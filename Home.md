@@ -42,15 +42,14 @@ Zoomlt內建工具 (縮放螢幕、書寫版面)
 <p>修改Proxy (proxy.mde.tw:3128)</p>
 <p>使用近端程式修改 (start.dat)</p>
 
-Week6
+<h1>Week6</h1>
 
-<a href="#%E8%BF%91%E7%AB%AF%E5%8F%AF%E6%94%9C%E7%92%B0%E5%A2%83%E4%B8%8B%E6%89%8D%E8%83%BD%E4%BD%BF%E7%94%A8git%E6%8C%87%E4%BB%A4">近端可攜環境下才能使用git指令</a>
-
-<p>git clone (克隆倉儲)</p><p>
-</p><p>git beanch (所在分支)</p><p>
-</p><p>cd 名稱 (更換目錄)</p><p>
-</p><p>mkdir 名稱 (建立子目錄)</p><p>
-</p><p>Y:\ 名稱 > git clone 連結網址</p>
+<a href=""> 近端可攜環境下才能使用git指令</a>
+<p>git clone (克隆倉儲)</p>
+<p>git beanch (所在分支)</p>
+<p>cd 名稱 (更換目錄)</p>
+<p>mkdir 名稱 (建立子目錄)</p>
+<p>Y:\ 名稱 > git clone 連結網址</p>
 <h4>EX. cd tmp -> git clone 連結網址 -> 2016fallcpb -> user -> yen.leo</h4>
 
 <h1>Week7</h1>
@@ -65,3 +64,5 @@ sep="" (去除空格)
 split(",") (切割)
 [:-1] (捨棄末項)
 </pre>
+
+#2016/11/06 15:06 刪除後重製wiki
