@@ -27,12 +27,12 @@ print ("學期總成績 " + str(sum) + "分")
 <h2>BMI指數</h2>
 #起始指數為0
 total = 0.0
-#身高(公尺)
-number1=float(input("Enter the midterm results(m): "))
+#身高
+number1=float(input("Enter your height(m): "))
 total = total + number1 * number1
-#體重(公分)
-number2=float(input("Enter the final grade(kg): "))
+#體重
+number2=float(input("Enter your weight(kg): "))
 total = number2 / total
 BMI = total
-print ("Your BMI is " + str(BMI) )
+print ("Your BMI is " + str(BMI))
 </pre>
