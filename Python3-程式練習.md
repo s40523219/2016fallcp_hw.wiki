@@ -34,5 +34,6 @@ total = total + number1 / 100 * number1 / 100
 number2=float(input("Enter your weight(kg): "))
 total = number2 / total
 BMI = total
+BMI = round(BMI,1)
 print ("Your BMI is " + str(BMI))
 </pre>
